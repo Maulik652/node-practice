@@ -1,0 +1,13 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    /* font-weight: 300; */
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+button{
+    margin:20px 5px;
+    width: 80px;
+}
